@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Archivo del Efecto 2000 (Y2K) · 1.º Bachillerato</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor">
+      <p class="etiqueta-fecha">31 DIC 1999 · 23:59:59 → 01 ENE 2000 · 00:00:00</p>
+      <h1>Archivo colaborativo del Efecto 2000</h1>
+      <p class="entradilla">
+        Durante décadas, muchos programas guardaron el año con solo dos dígitos (<code>99</code> en vez de <code>1999</code>) para ahorrar memoria.
+        Al llegar el año 2000, el cambio a <code>00</code> amenazaba con confundirlo con <code>1900</code>.
+        Esta web recoge anécdotas reales de aquel momento y explica por qué importó para la informática actual.
+      </p>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <section class="panel-contexto" aria-labelledby="titulo-importancia">
+      <h2 id="titulo-importancia">¿Por qué sigue siendo importante el Efecto 2000?</h2>
+      <div class="rejilla-contexto">
+        <article class="caja-contexto">
+          <h3>No fue un engaño</h3>
+          <p>Si el 1 de enero de 2000 no se desplomó la infraestructura mundial fue porque miles de técnicos revisaron y corrigieron millones de líneas de código durante años antes de la medianoche.</p>
+        </article>
+        <article class="caja-contexto">
+          <h3>Los atajos sobreviven décadas</h3>
+          <p>El software escrito con prisas para ahorrar unos bytes acabó sosteniendo bancos, vuelos y hospitales treinta años después. Hoy el problema del año 2038 recuerda la misma lección.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="barra-controles" aria-label="Filtros y resumen">
+      <div id="filtros" class="filtros" role="group" aria-label="Filtrar anécdotas por categoría"></div>
+      <p id="contador" class="contador" aria-live="polite"></p>
+      <p id="aviso-modo" class="aviso-modo"></p>
+    </section>
+
+    <section aria-labelledby="titulo-anecdotas">
+      <h2 id="titulo-anecdotas" class="titulo-seccion">Anécdotas y lecciones recogidas por la clase</h2>
+      <div id="lista-anecdotas" class="rejilla-anecdotas"></div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Proyecto colaborativo de Ciencias de la Computación (1.º Bachillerato) · Cada ficha proviene de <code>anecdotas/*.json</code>.</p>
+    </div>
+  </footer>
+
+  <script src="web/datos-iniciales.js"></script>
+  <script src="web/datos-locales.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "titulo": "El heredero del Efecto 2000: el problema del año 2038",
+  "fecha": "19 de enero de 2038 (03:14:07 UTC)",
+  "lugar": "Sistemas de 32 bits en todo el mundo",
+  "categoria": "Lección para hoy",
+  "anecdota": "Muchos sistemas Unix y dispositivos antiguos cuentan el tiempo en segundos desde 1970 usando un entero con signo de 32 bits, cuyo valor máximo es 2.147.483.647. Un segundo después de las 03:14:07 UTC del 19 de enero de 2038, ese contador se desbordará y volverá a diciembre de 1901.",
+  "importancia": "El Efecto 2000 enseñó que las decisiones rápidas sobre cómo guardar datos sobreviven décadas; hoy exige migrar sistemas embebidos antiguos a 64 bits con años de antelación.",
+  "fuente": "Documentación histórica sobre el Problema del Año 2038 (Unix time)",
+  "autor": "balejosg"
+}

@@ -1,0 +1,10 @@
+{
+  "titulo": "El reloj del Observatorio Naval que marcó el año 19100",
+  "fecha": "1 de enero de 2000",
+  "lugar": "Estados Unidos",
+  "categoria": "Fallo real",
+  "anecdota": "Durante unos 45 minutos tras la medianoche de Año Nuevo, una web oficial del Observatorio Naval de EE. UU. mostró la fecha «1 de enero de 19100». El reloj atómico funcionaba bien, pero un script de la página pegaba el texto «19» delante de los años transcurridos desde 1900 (100).",
+  "importancia": "Muestra que muchos fallos del Efecto 2000 nacieron de pequeños atajos al manejar fechas en código que nadie revisaba hasta que llegó el caso borde.",
+  "fuente": "Computerworld / archivo histórico del Efecto 2000",
+  "autor": "balejosg"
+}

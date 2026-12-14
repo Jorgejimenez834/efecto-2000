@@ -1,0 +1,4 @@
+web/datos-locales.js
+__pycache__/
+*.pyc
+.DS_Store
