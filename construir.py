@@ -35,13 +35,16 @@ def cargar_anecdotas(carpeta: Path) -> tuple[list[dict], list[str]]:
 
     rutas = sorted(
         p for p in carpeta.iterdir()
-        if p.is_file() and p.suffix == ".json" and not p.name.startswith(".")
+        if p.is_file() and p.suffix.lower() == ".json" and not p.name.startswith(".")
     )
 
     for ruta in rutas:
         try:
             contenido = ruta.read_text(encoding="utf-8-sig")
             dato = json.loads(contenido)
+        except UnicodeDecodeError:
+            errores.append(f"{ruta.name}: el archivo no está guardado en UTF-8 (revisa la codificación).")
+            continue
         except json.JSONDecodeError as exc:
             errores.append(f"{ruta.name}: JSON mal formado (línea {exc.lineno}, columna {exc.colno}).")
             continue
