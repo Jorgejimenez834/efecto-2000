@@ -1,0 +1,10 @@
+{
+  "titulo": "Una multa de 91.000 dólares por devolver una película tarde",
+  "fecha": "1 de enero de 2000",
+  "lugar": "Nueva York, Estados Unidos",
+  "categoria": "Fallo real",
+  "anecdota": "Al llegar el año 2000, el sistema de una tienda de alquiler de vídeos de Nueva York confundió el año 2000 con 1900 y calculó que una película llevaba 100 años sin devolverse. El cliente recibió un cargo por retraso de unos 91.000 dólares, una cifra que el propio Pentágono mencionó como la anécdota más llamativa del cambio de milenio.",
+  "importancia": "Demuestra que un error de fechas aparentemente pequeño puede generar cálculos absurdos en sistemas de facturación y que conviene tratar las fechas como casos límite desde el diseño.",
+  "fuente": "BBC News, 3 de enero de 2000 (declaraciones del Pentágono sobre incidencias del Y2K).",
+  "autor": "jorgejimenez834"
+}
